@@ -9,8 +9,15 @@ Heart: 5 drops jasmine, 3 rose, 2 each lily-of-the-valley, tuberose, freesia, or
 Top: 4 drops pear, 3 melon, 3 magnolia, 2 peach, 2 mandarin, 3 bergamot; add 1 drop honey absolute for the golden glow.
 Cap, shake 30 seconds, macerate 14 days in the dark, shaking daily; rest 24 hours before use. Patch-test 1 drop inside the elbow, wait 24 hours, stop if it itches; keep off broken skin and out of eyes."""
 
+REQUIRED_NOTES = ["pear", "melon", "magnolia", "peach", "mandarin", "bergamot",
+                  "jasmine", "lily-of-the-valley", "tuberose", "freesia", "rose",
+                  "orchid", "plum", "violet", "white-musk", "vanilla",
+                  "cedarwood", "blackberry", "macerate", "Patch-test"]
+
 if __name__ == "__main__":
     assert 1 <= len(TEXT) <= 900, len(TEXT)
+    missing = [n for n in REQUIRED_NOTES if n not in TEXT]
+    assert not missing, missing
     out = sys.argv[1] if len(sys.argv) > 1 else "/output/entry.txt"
     d = os.path.dirname(os.path.abspath(out))
     os.makedirs(d, exist_ok=True)
