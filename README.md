@@ -4,8 +4,9 @@
 
 # GOLDEN HOUR IN A TEACUP: an inspired-by J'adore kitchen perfume
 
-Stdlib-only Python entry writing one 852-character recipe to
-`/output/entry.txt`: a 10 ml roll-on built by warm-teacup layering — rose
-petals and jasmine tea steeped in jojoba oil, then base, heart and top tiers
-in exact drops covering every named J'adore note, 14-day maceration and a
-patch-test safety note. Original inspired-by blend, not a dupe.
+Stdlib-only Python entry writing one 893-character recipe to
+`/output/entry.txt`: a 10 ml roll-on built by warm-teacup layering — 7.5 ml
+jojoba warmed at 40C, then base, heart and top tiers in exact drops (49
+total) covering all 18 named J'adore notes, a three-sentence mixing order,
+14-day maceration and a patch-test safety note. Original inspired-by blend,
+not the proprietary formula.
